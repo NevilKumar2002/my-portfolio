@@ -130,7 +130,7 @@ export default function Hero() {
                 </p>
                 <p className="max-w-[600px] text-muted-foreground md:text-lg">
                   I build responsive, user-friendly web applications using
-                  Next.js, React.js and modern CSS frameworks with a focus on
+                  Next.js, React.js, React Native and modern CSS frameworks with a focus on
                   performance optimization and component reusability.
                 </p>
 

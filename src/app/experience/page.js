@@ -91,10 +91,37 @@ const ExperiencePage = () => {
 
   // Experience data with highlights and icons for each skill
   const experiences = [
+
+     {
+      title: "Software Engineer",
+      company: "WebileApps (India) Pvt. Ltd.",
+      companySubtitle: "A KFin Technologies Company",
+      period: "August 2025 - Present",
+      color: "from-emerald-500/50 to-teal-500/50",
+      iconColor: "text-emerald-500",
+      description: [
+        "Contributing to the Invesco Investor Application, an Expo-based React Native project targeting web platform.",
+        "Implementing and debugging multi-step investment transaction flows (SIP, Lumpsum, STP, SWP, Switch, Redemption) using Redux Toolkit.",
+        "Wiring GTM/GA4 ecommerce analytics across transaction screens with custom dimensions, SHA-256 PAN hashing, and structured dataLayer events.",
+        "Resolving production bugs across OTP verification modals, mandate checkout flows, and payload construction for new folio and on-fly mandate scenarios.",
+      ],
+      highlights: [
+        { text: "React Native", icon: <Zap className="h-4 w-4" /> },
+        { text: "GTM/GA4 Analytics", icon: <Code className="h-4 w-4" /> },
+      ],
+      skills: [
+        { name: "React Native", color: "bg-emerald-500/20 text-emerald-600" },
+        { name: "Expo", color: "bg-teal-500/20 text-teal-600" },
+        { name: "Redux Toolkit", color: "bg-purple-500/20 text-purple-600" },
+        { name: "RTK Query", color: "bg-blue-500/20 text-blue-600" },
+        { name: "TypeScript", color: "bg-sky-500/20 text-sky-600" },
+        { name: "GTM/GA4", color: "bg-orange-500/20 text-orange-600" },
+      ],
+    },
     {
       title: "Software Developer",
       company: "BeamX Techlabs Pvt.Ltd",
-      period: "October 2024 - Present",
+      period: "October 2024 - August 2025",
       color: "from-blue-500/50 to-cyan-500/50",
       iconColor: "text-blue-500",
       description: [

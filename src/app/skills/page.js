@@ -89,7 +89,7 @@ const SkillsSection = () => {
   const toolsVisible = useScrollIntoView("tools-skills-section");
 
   // Skills data organized by category
-  const skillsData = {
+const skillsData = {
     frontend: [
       {
         name: "HTML5",
@@ -134,6 +134,27 @@ const SkillsSection = () => {
         shadowColor: "shadow-black/20",
       },
       {
+        name: "React Native",
+        icon: <Code className="h-5 w-5" />,
+        level: 70,
+        color: "from-sky-400 to-sky-600",
+        shadowColor: "shadow-sky-500/20",
+      },
+      {
+        name: "Expo",
+        icon: <Cpu className="h-5 w-5" />,
+        level: 70,
+        color: "from-slate-500 to-slate-700",
+        shadowColor: "shadow-slate-500/20",
+      },
+      {
+        name: "Redux Toolkit",
+        icon: <Terminal className="h-5 w-5" />,
+        level: 75,
+        color: "from-purple-500 to-purple-700",
+        shadowColor: "shadow-purple-500/20",
+      },
+      {
         name: "Tailwind CSS",
         icon: <Layout className="h-5 w-5" />,
         level: 90,
@@ -155,6 +176,13 @@ const SkillsSection = () => {
         level: 70,
         color: "from-gray-600 to-gray-700",
         shadowColor: "shadow-gray-500/20",
+      },
+      {
+        name: "RESTful APIs",
+        icon: <Server className="h-5 w-5" />,
+        level: 85,
+        color: "from-indigo-500 to-indigo-600",
+        shadowColor: "shadow-indigo-500/20",
       },
       {
         name: "MongoDB",
@@ -187,18 +215,25 @@ const SkillsSection = () => {
         shadowColor: "shadow-blue-500/20",
       },
       {
+        name: "RTK Query",
+        icon: <Server className="h-5 w-5" />,
+        level: 75,
+        color: "from-rose-500 to-rose-600",
+        shadowColor: "shadow-rose-500/20",
+      },
+      {
+        name: "GTM / GA4",
+        icon: <Terminal className="h-5 w-5" />,
+        level: 70,
+        color: "from-amber-500 to-orange-500",
+        shadowColor: "shadow-amber-500/20",
+      },
+      {
         name: "Responsive Design",
         icon: <Layout className="h-5 w-5" />,
         level: 85,
         color: "from-purple-500 to-purple-600",
         shadowColor: "shadow-purple-500/20",
-      },
-      {
-        name: "RESTful APIs",
-        icon: <Server className="h-5 w-5" />,
-        level: 80,
-        color: "from-indigo-500 to-indigo-600",
-        shadowColor: "shadow-indigo-500/20",
       },
     ],
   };

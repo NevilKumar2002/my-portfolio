@@ -17,6 +17,13 @@ import { useEffect, useState } from "react";
 
 const projects = [
   {
+    title: "Invesco Investor Application",
+    description:
+      "Contributing to a cross-platform mutual fund investment platform for Invesco India built with Expo and React Native. Implemented transaction flows, GTM/GA4 analytics, and resolved production bugs across mandate and checkout scenarios.",
+    technologies: ["React Native", "Expo", "Redux Toolkit", "RTK Query", "TypeScript", "GTM/GA4"],
+    link: "#",
+  },
+  {
     title: "IVL (Imperial Vaults) – CRM Project",
     description:
       "Comprehensive CRM system for secure storage of valuable items in bank-style lockers. Engineered modules for Bookings, Payments, Inventory Management with responsive design.",

@@ -266,20 +266,21 @@ const About = () => {
                       }
                       transition={{ delay: 0.4, duration: 0.8 }}
                     >
-                      <p className="mb-4 text-muted-foreground">
+                     <p className="mb-4 text-muted-foreground">
                         I am Nevil Kumar Gurram, a passionate Software Developer
-                        based in Hyderabad, specializing in building responsive,
-                        user-friendly web applications using the MERN stack.
-                        With over 6 months of professional experience, I focus
-                        on creating efficient, scalable frontend solutions using
-                        Next.js, React.js, and modern CSS frameworks.
+                        based in Hyderabad with 2 years of professional
+                        experience. Currently contributing to the Invesco
+                        Investor Application at WebileApps (India) Pvt. Ltd., a
+                        KFin Technologies Company, working on an Expo-based
+                        React Native platform targeting web.
                       </p>
                       <p className="text-muted-foreground">
-                        My journey in tech began with a strong foundation in
-                        problem-solving and analytical thinking. I love
-                        translating design concepts into pixel-perfect
-                        interfaces while ensuring optimal performance and
-                        seamless user experiences.
+                        My background spans the MERN stack, React Native, and
+                        modern frontend tooling. I focus on building responsive,
+                        production-grade interfaces, debugging complex
+                        transaction flows, and wiring analytics pipelines — while
+                        continuously growing my skills across web and
+                        cross-platform development.
                       </p>
 
                       <motion.div
@@ -291,9 +292,12 @@ const About = () => {
                         transition={{ delay: 0.8, duration: 0.5 }}
                       >
                         {[
-                          "Frontend Development",
                           "React.js",
                           "Next.js",
+                          "React Native",
+                          "Expo",
+                          "Redux Toolkit",
+                          "TypeScript",
                           "Tailwind CSS",
                           "REST API",
                         ].map((skill, i) => (
